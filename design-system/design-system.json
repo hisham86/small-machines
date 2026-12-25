@@ -1,0 +1,25 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-25T12:40:00Z"
+ },
+ "title": "small machines",
+ "namespace": "SmallMachines",
+ "libraries": [],
+ "sections": {},
+ "groups": [],
+ "assetGroups": {},
+ "blobs": {},
+ "docs": {
+  "readme": "project/README.md",
+  "sections": []
+ },
+ "lastChange": {
+  "by": "Hisham",
+  "at": "2026-12-25T12:40:00Z",
+  "via": "Claude",
+  "note": "First version"
+ }
+}

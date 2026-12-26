@@ -30,8 +30,10 @@ Open `skill/assets/starter-machine.html` or `skill/assets/starter-page.html` in 
 
 ## Fonts
 
-Hanken Grotesk, DM Mono and Doto are open fonts under the SIL Open Font License. They belong to their own authors.
+Hanken Grotesk, DM Mono and Doto are open fonts under the SIL Open Font License. They belong to their own authors. The licence texts are in `design-system/fonts/licences`.
 
 ## Licence
 
-No licence has been chosen yet, so all rights are reserved for now.
+[MIT](LICENSE) © 2026 Hisham Mohamad. You can use, change and share this, including in paid work, as long as you keep the copyright notice.
+
+The MIT licence does not cover the fonts, which keep their own licence. The Teenage Engineering name and products belong to them, and nothing here gives you rights to them.
